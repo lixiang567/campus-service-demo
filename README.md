@@ -4,6 +4,8 @@
 
 **在线演示地址：** https://lixiang567.github.io/campus-service-demo/
 
+> 首次访问若返回 404：静态文件已推送到本仓库 `main` 分支，但 GitHub Pages 需要仓库所有者启用一次——`Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main / (root) → Save`，保存后等待 1–2 分钟重新打开即可。启用后无需再操作。
+
 ## 演示内容
 
 | 页面 | 地址 | 说明 |
@@ -40,7 +42,17 @@
 | --- | --- |
 | ![首页](screenshots/home.png) | ![模拟用例](screenshots/cases.png) |
 
-![管理后台演示](screenshots/admin-dashboard.png)
+| 学生体验 | 服务者体验 |
+| --- | --- |
+| ![学生体验](screenshots/student.png) | ![服务者体验](screenshots/provider.png) |
+
+| 管理后台演示 | 服务审核 |
+| --- | --- |
+| ![管理后台演示](screenshots/admin-dashboard.png) | ![服务审核](screenshots/admin-services.png) |
+
+| 用户管理 | 移动端首页 |
+| --- | --- |
+| ![用户管理](screenshots/admin-users.png) | ![移动端首页](screenshots/home-mobile.png) |
 
 ## 说明
 
